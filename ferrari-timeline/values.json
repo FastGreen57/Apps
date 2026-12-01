@@ -1,5 +1,5 @@
 {
-"asOf": "2026-11-26",
+"asOf": "2026-12-01",
 "values": {
 "125 S": {
 "v": null,
@@ -150,13 +150,13 @@
 "url": "https://www.classic.com/m/ferrari/330/"
 },
 "365 California": {
-"v": 4250000,
+"v": 3000000,
 "kind": "est",
-"src": "RM Sotheby's Miami 2024 estimate",
-"url": "https://rmsothebys.com/auctions/mi24/lots/r0135-1967-ferrari-365-california-spyder-by-pininfarina/",
-"lo": 4000000,
-"hi": 4500000,
-"note": "Estimate $4.0M–$4.5M; the car did not sell."
+"src": "RM Sotheby's Monterey 2024 estimate",
+"url": "https://backoffice.rmsothebys.com/auctions/mo24/lots/r0169-1967-ferrari-365-california-spyder-by-pininfarina/",
+"lo": 2750000,
+"hi": 3250000,
+"note": "Estimate $2.75M–$3.25M (Aug 2024); the car did not sell."
 },
 "Dino 206 GT": {
 "v": 697730,
@@ -252,19 +252,19 @@
 "url": "https://www.classic.com/m/ferrari/berlinetta-boxer/"
 },
 "208 GTB Turbo": {
-"v": 83694,
+"v": 84930,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/testarossa/"
 },
 "288 GTO": {
-"v": 3872124,
+"v": 3965591,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/testarossa/"
 },
 "Testarossa": {
-"v": 150201,
+"v": 152139,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/testarossa/"
@@ -318,28 +318,28 @@
 "url": "https://www.classic.com/m/ferrari/456/"
 },
 "F355": {
-"v": 138660,
+"v": 138675,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/f355/",
 "lo": 89963,
-"hi": 138660,
+"hi": 138675,
 "note": "Manual Berlinetta; F1-gearbox cars about $90K."
 },
 "F512 M": {
-"v": 471837,
+"v": 515547,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/testarossa/"
 },
 "F50": {
-"v": 4641537,
+"v": 5403148,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/testarossa/"
 },
 "550 Maranello": {
-"v": 165818,
+"v": 163152,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/550/"
@@ -354,7 +354,7 @@
 "note": "Manual; F1-gearbox cars about $75K."
 },
 "550 Barchetta Pininfarina": {
-"v": 498214,
+"v": 582828,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/550/"
@@ -369,7 +369,7 @@
 "note": "Manual; F1-gearbox cars about $113K."
 },
 "Enzo": {
-"v": 3500116,
+"v": 3542879,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/testarossa/"
@@ -381,20 +381,20 @@
 "url": "https://www.classic.com/m/ferrari/360/"
 },
 "612 Scaglietti": {
-"v": 83790,
+"v": 83094,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/612-scaglietti/",
-"lo": 83790,
+"lo": 83094,
 "hi": 239683,
 "note": "Rare manual cars about $240K."
 },
 "F430": {
-"v": 142000,
-"kind": "sale",
-"src": "CLASSIC.COM recent US sale",
+"v": 110595,
+"kind": "market",
+"src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/f430/coupe/f1/",
-"note": "F1 Berlinetta, Oct 2025."
+"note": "F1 Berlinetta."
 },
 "Superamerica": {
 "v": 315432,
@@ -436,7 +436,7 @@
 "url": "https://www.classic.com/m/ferrari/f430/"
 },
 "458 Italia": {
-"v": 184359,
+"v": 190220,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/458/"
@@ -454,7 +454,7 @@
 "url": "https://www.classic.com/m/ferrari/599/"
 },
 "FF": {
-"v": 116220,
+"v": 117314,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/testarossa/"
@@ -526,7 +526,7 @@
 "note": "Ten built for Japanese clients; none sold publicly."
 },
 "812 Superfast": {
-"v": 319686,
+"v": 322239,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/812/"
@@ -562,13 +562,13 @@
 "url": "https://www.classic.com/m/ferrari/sf90/"
 },
 "Roma": {
-"v": 210355,
+"v": 203558,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/roma/"
 },
 "812 GTS": {
-"v": 532963,
+"v": 546646,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/812/"
@@ -580,7 +580,7 @@
 "url": "https://www.classic.com/m/ferrari/296/"
 },
 "812 Competizione": {
-"v": 1603156,
+"v": 1679464,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/812/"
@@ -602,7 +602,7 @@
 "note": "Dealer asking prices; no settled sales yet."
 },
 "Roma Spider": {
-"v": 302000,
+"v": 278581,
 "kind": "market",
 "src": "CLASSIC.COM market benchmark",
 "url": "https://www.classic.com/m/ferrari/roma/"
@@ -634,11 +634,11 @@
 "hi": 537524
 },
 "Amalfi": {
-"v": 300000,
+"v": 261810,
 "kind": "new",
-"src": "Expected US price (Motor1)",
-"url": "https://www.motor1.com/news/764434/2026-ferrari-amalfi/",
-"note": "Approximate; official US pricing not published."
+"src": "Reported US starting price (Bloomberg, via CarsFrenzy)",
+"url": "https://carsfrenzy.net/2026-ferrari-amalfi-price/",
+"note": "Before destination; Ferrari has not published an official US price."
 },
 "849 Testarossa": {
 "v": 540000,
